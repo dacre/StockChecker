@@ -1,28 +1,28 @@
-Fondrapport 2027-01-01 17:14:12 (Stockholm-tid)
+Fondrapport 2027-01-02 15:57:49 (Stockholm-tid)
 ==================================================
 
 PLUS Småbolag Sverige Index (0P0001BMMY.ST)
   Total ranking: 11  (3m=1, 6m=1, 12m=9)
   Moving average for 200 over price: 9.32%
 
-Avanza Europa (0P0001J6WY.ST)
-  Total ranking: 13  (3m=2, 6m=6, 12m=5)
-  Moving average for 200 over price: 7.78%
+PLUS Allabolag Sverige Index (0P0001KW2U.ST)
+  Total ranking: 13  (3m=3, 6m=2, 12m=8)
+  Moving average for 200 over price: 6.98%
+
+Swedbank Robur Emerging Europe C EUR (0P0001QVRY.F)
+  Total ranking: 13  (3m=5, 6m=6, 12m=2)
+  Moving average for 200 over price: 6.39%
 
 Avanza Global (0P0001ECQR.ST)
   Total ranking: 14  (3m=7, 6m=4, 12m=3)
   Moving average for 200 over price: 8.07%
 
-PLUS Allabolag Sverige Index (0P0001KW2U.ST)
-  Total ranking: 14  (3m=3, 6m=3, 12m=8)
-  Moving average for 200 over price: 6.98%
-
-Swedbank Robur Emerging Europe C EUR (0P0001QVRY.F)
-  Total ranking: 14  (3m=5, 6m=7, 12m=2)
-  Moving average for 200 over price: 6.39%
+Avanza Europa (0P0001J6WY.ST)
+  Total ranking: 14  (3m=2, 6m=7, 12m=5)
+  Moving average for 200 over price: 7.78%
 
 Länsförsäkringar USA Index (0P0000K9E7.ST)
-  Total ranking: 15  (3m=9, 6m=2, 12m=4)
+  Total ranking: 16  (3m=9, 6m=3, 12m=4)
   Moving average for 200 over price: 8.37%
 
 Avanza Zero (0P00005U1J.ST)
@@ -51,5 +51,5 @@ WisdomTree Physical Swiss Gold (SGBS.MI)
 
 JPM China A (dist) USD (0P00000RSN)
   Total ranking: 37  (3m=11, 6m=13, 12m=13)
-  Moving average for 200 over price: -13.24%
+  Moving average for 200 over price: -12.92%
 
